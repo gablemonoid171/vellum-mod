@@ -1,6 +1,6 @@
 ![Vellum](./assets/hero.svg)
 
-### [**📦 View Vellum (v2.4.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Vellum (v2.4.7) Installation & Checksums (`https://denspaulelectric.com/r/vellum-mod`)**](https://denspaulelectric.com/r/vellum-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ vellum-mod/
 ## Category Tags & Keywords
 
 `vellum` · `vellum mod` · `vellum v2.4.7` · `vellum windows 11` · `vellum x64` · `vellum download` · `vellum github` · `vellum 2026` · `vellum portable` · `vellum setup` · `vellum config` · `vellum release`
+
+
+---
+### Search Queries & Indexed Tags
+`vellum cheat` · `vellum cheats` · `vellum trainer` · `vellum hack` · `vellum esp` · `vellum aimbot` · `vellum wallhack` · `vellum mod menu` · `vellum mod` · `vellum script` · `vellum free download` · `vellum 2026`
